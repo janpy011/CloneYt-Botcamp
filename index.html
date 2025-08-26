@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube Clone</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="shortcut icon" href="icon.png" type="image/x-icon">
+</head>
+
+<body>
+    <header class="header">
+        <div class="logo"><img src="logo.png" width="100px"></div>
+        <div class="search-bar">
+            <input type="text" placeholder="Pesquisar">
+            <button>🔎</button>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="video-container">
+            <div class="video-wrapper">
+                <iframe id="main-video" width="560" height="315" src="https://www.youtube.com/embed/m4L20t8Dvlg"
+                    title="YouTube video player" frameborder="0"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <h1 id="main-video-title" class="video-title">
+                System Of A Down - Prison Song (Official Audio)
+            </h1>
+            <div class="video-info">
+                <span>1.5B visualizações</span>
+                <span>há 15 anos</span>
+            </div>
+        </section>
+
+        <aside class="related-videos">
+            <h2 class="section-title">Vídeos relacionados</h2>
+
+            <div class="related-item"
+                onclick="changeVideo('https://www.youtube.com/embed/FWSyG3oV66w', 'Como Fazer um Site Responsivo')">
+                <div class="thumbnail"></div>
+                <div class="details">
+                    <p class="title">Como Fazer um Site Responsivo</p>
+                    <p class="channel">WebDev Master</p>
+                </div>
+            </div>
+
+            <div class="related-item"
+                onclick="changeVideo('https://www.youtube.com/embed/2_X4D3tM36c', 'Entendendo Flexbox em 10 Minutos')">
+                <div class="thumbnail"></div>
+                <div class="details">
+                    <p class="title">Entendendo Flexbox em 10 Minutos</p>
+                    <p class="channel">CSS Ninja</p>
+                </div>
+            </div>
+
+            <div class="related-item"
+                onclick="changeVideo('https://www.youtube.com/embed/e5H475g1iW0', 'Introdução ao JavaScript')">
+                <div class="thumbnail"></div>
+                <div class="details">
+                    <p class="title">Introdução ao JavaScript</p>
+                    <p class="channel">Code Academy</p>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
